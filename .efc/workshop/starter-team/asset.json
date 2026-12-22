@@ -1,0 +1,16 @@
+{
+  "id": "starter-team",
+  "name": "EFC Starter Team",
+  "version": "1.0.0",
+  "author": "Embodied FC",
+  "description": "从一支五人球队开始，调整射门距离，观察策略如何影响比赛。",
+  "path": ".",
+  "kind": "team",
+  "tags": [
+    "arena",
+    "python",
+    "playtest"
+  ],
+  "license": "NOASSERTION",
+  "cover": "cover.png"
+}
