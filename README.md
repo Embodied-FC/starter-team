@@ -74,3 +74,7 @@ python scripts/evaluate_five.py --duration 30 --no-radio
 ## 测试
 
 在准备好上述 Arena 环境及 `pytest` 后，于 starter-team 根目录运行 `python -m pytest tests`。测试包含单席策略、队报隔离、接管恢复、裁判回放和 T2 物理闭环。Arena 源码默认取同级 `arena/`，可通过 `EFC_ARENA_DIR` 指定其他位置。
+
+## 许可证
+
+本仓库自有的球队代码、配置和文档采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）。Arena、T2 模型、运控权重和其他第三方依赖不因本声明获得授权。
